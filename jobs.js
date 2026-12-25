@@ -1,5 +1,28 @@
 const listings=[
   {
+  "id": "upsc-assistant-legislative-counsel-2026",
+  "title": "Assistant Legislative Counsel (Grade IV) · 8 posts",
+  "org": "UPSC · Legislative Department",
+  "sector": "Government",
+  "dept": "Ministry of Law and Justice",
+  "cat": "Legal",
+  "city": "New Delhi",
+  "state": "Delhi",
+  "logo": "UP",
+  "q": "Graduate",
+  "extra": "Postgraduate",
+  "exp": 5,
+  "expLabel": "5 or 7 years by route",
+  "scale": "Pay Level 11",
+  "start": "2026-12-12",
+  "date": "2027-01-01",
+  "endTime": "18:00",
+  "elig": "UPSC 15/2026 · Vacancy 26121501212. विधि में डिग्री या समकक्ष योग्यता अनिवार्य है। पुराने विज्ञापन 12/2026 के आवेदक फिर से आवेदन करें। Law degree plus an eligible route: 7 years in specified judicial or government legal roles, LLM with 5 years of law teaching or research, or qualified legal practitioner aged 30+ under Note 4. Upper age UR/EWS 40, OBC 43, SC 45. See notice for relaxations. Apply by 6 PM IST on 1 January 2027.",
+  "docs": "Keep age proof, law degree, relevant service, teaching, research or practice certificates and applicable reservation documents ready. Follow the UPSC instructions for uploads.",
+  "url": "https://upsconline.nic.in/",
+  "notice": "https://upsc.gov.in/uploads/2026/12/AdvtNo-15-2026-Engl-111226.pdf"
+},
+  {
     "org": "District Health & Family Welfare Samiti, Howrah",
     "sector": "Government",
     "state": "West Bengal",
