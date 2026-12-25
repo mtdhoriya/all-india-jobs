@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 230" fill="#aecdfd">
+<defs>
+<pattern id="w" width="11" height="12" patternUnits="userSpaceOnUse"><path fill="#e4f1ff" d="M2 1h6v8H2z"/></pattern>
+<g id="tower"><path d="M0 0h47v155H0z"/><path fill="url(#w)" d="M4 5h39v145H4z"/></g>
+<g id="tree"><circle r="18"/><circle cx="17" cy="7" r="14"/><circle cx="-13" cy="8" r="12"/></g>
+</defs>
+<circle cx="393" cy="176" r="144" fill="#d5e7ff"/>
+<path fill="white" opacity=".9" d="M63 99q7-11 21-8c6-28 39-25 45-5q20-4 25 13zM435 58q7-12 20-8c6-21 33-21 40 0q13-4 20 8zM546 116q8-16 28-12c10-28 47-23 49 3l17 9z"/>
+<g fill="none" stroke="#709ef0" stroke-width="2.2" stroke-linecap="round"><path d="M190 61q8-2 12 5 3-8 13-9M222 42q6-1 9 4 4-7 10-6M460 85q7 0 10 6 3-7 12-8"/></g>
+<g opacity=".65"><use href="#tower" x="82" y="153"/><use href="#tower" x="136" y="121"/><use href="#tower" x="176" y="146"/><use href="#tower" x="387" y="118"/><use href="#tower" x="505" y="99"/><use href="#tower" x="558" y="136"/></g>
+<path fill="#92bafa" d="M427 212V109l40-16v119M561 215V80l32 12v123M198 210V88h39v122"/>
+<path fill="url(#w)" d="M433 210V114l28-12v108M566 215V90l22 7v118M204 210V94h27v116"/>
+<path stroke="#386dc6" stroke-width="3" d="M311 83V7"/>
+<path fill="#ff942f" d="M312 9c26-11 40 12 70 1v13c-30 11-44-12-70-1z"/>
+<path fill="#fff" d="M312 22c26-11 40 12 70 1v13c-30 11-44-12-70-1z"/>
+<circle cx="346" cy="29.5" r="4.7" fill="none" stroke="#305fad" stroke-width="1.5"/>
+<path fill="#19a46d" d="M312 35c26-11 40 12 70 1v13c-30 11-44-12-70-1z"/>
+<g fill="#699af0"><path d="M243 220v-20h7v-78h-6v-12h12V91h14V79h19l7-8h30l7 8h21v12h13v19h12v12h-6v78h6v20h-44v-52a24 27 0 0 0-48 0v52Z"/></g>
+<path fill="#a0c4ff" d="M257 199v-78h108v78h-24v-35a30 31 0 0 0-60 0v35zM262 95h99v15h-99zM274 82h75v7h-75z"/>
+<path fill="#467bd8" d="M244 116h135v6H244zm15 34h18v47h-18zm86 0h18v47h-18zm-103 51h44v6h-44zm94 0h44v6h-44z"/>
+<text x="311" y="106" font-family="Arial" font-size="11" text-anchor="middle" fill="#386cc3" letter-spacing="3">INDIA</text>
+<g fill="#6395eb"><use href="#tree" x="221" y="199"/><use href="#tree" x="402" y="192"/><use href="#tree" x="600" y="188"/><use href="#tree" x="109" y="205"/></g>
+<g stroke="#5289e4" stroke-width="3" fill="#cbe2ff"><path d="M495 212q-79-11-86-62 40 0 78 41 27-44 89-42-19 56-81 63Z"/><path d="M490 212q-51-18-49-85 47 20 49 65 7-51 54-68 3 61-54 88Z"/><path fill="#f4f9ff" d="M491 211q-49-50 0-108 47 55 0 108Z"/></g>
+<path fill="#548be8" d="M98 218h532v12H98zM423 207h142v14H423z"/>
+<path fill="#346dd0" d="M0 230v-8l640-12v20z"/>
+<g fill="#eef6ff" stroke="#467eda" stroke-width="3"><path d="M56 222l20-26q6-9 19-9h122l26 32z"/></g>
+<path fill="#386fce" d="M69 211l13-17h24v17zm44-17h20v16h-20zm27 0h20v16h-20zm27 0h20v16h-20zm27 0h20v16h-20z"/>
+<path stroke="#ff933d" stroke-width="4" d="M65 216l167-3"/>
+</svg>
