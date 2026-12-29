@@ -1,5 +1,22 @@
 const listings=[
   {
+    "id": "nabard-grade-a-2026",
+    "title": "Assistant Manager Grade A · RDBS, Rajbhasha & Protocol and Security",
+    "org": "NABARD",
+    "logo": "NB",
+    "sector": "Government",
+    "dept": "Rural Development Banking Service, Rajbhasha, Protocol & Security Service",
+    "cat": "Banking",
+    "state": "All India",
+    "city": "All India",
+    "start": "2026-12-23",
+    "reg": "2027-01-11",
+    "date": "2027-01-11",
+    "url": "https://ibpsreg.ibps.in/nabrdamdec26/",
+    "elig": "Check the NABARD Grade A notification for the age, qualifications and experience applicable to your chosen service. नाबार्ड सहायक प्रबंधक के लिए आवेदन अंग्रेज़ी में भरें। पंजीकरण, आवेदन, संशोधन और शुल्क की अंतिम तिथि 11 जनवरी 2027 है। 26 जनवरी केवल प्रिंट लेने की अंतिम तिथि है।",
+    "docs": "Prepare a photo, a signature in black ink, a left thumb impression and a handwritten declaration in English. A live photo is also required. See How to Apply on the IBPS page."
+  },
+  {
     "id": "marriott-26153137",
     "title": "Front Office Associate / Guest Experience Expert",
     "org": "Fairfield by Marriott Ahmedabad",
