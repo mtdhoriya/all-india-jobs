@@ -705,5 +705,47 @@ const listings=[
     "notice": "https://upsc.gov.in/uploads/2026/12/AdvtNo-16-2026-Engl-241226.pdf",
     "logo": "rail",
     "endTime": "18:00"
-  }
+  },
+{
+  "id": "gujarat-highcourt-english-steno-gb-2026",
+  "title": "English Stenographer Grade-II (Group-B) · 74 posts",
+  "org": "High Court of Gujarat",
+  "logo": "HC",
+  "sector": "Government",
+  "cat": "Administration",
+  "dept": "District Judiciary, Industrial Courts & Labour Courts",
+  "city": "Across Gujarat",
+  "state": "Gujarat",
+  "start": "2026-12-28",
+  "date": "2027-01-20",
+  "endTime": "23:59",
+  "pay": "44900–142400",
+  "q": "Graduate",
+  "exp": 0,
+  "elig": "Advertisement RC/1434/2026 (ES2). 74 posts: 73 in District Judiciary and 1 in Industrial Courts & Labour Courts. Graduate in any discipline from a recognised university; English shorthand speed 120 words per minute; basic computer knowledge; sufficient knowledge of English, Gujarati and Hindi. Age 21–40 as on 20 January 2027, with relaxations specified in the official notice. Pay matrix ₹44,900–₹1,42,400 plus usual allowances.",
+  "docs": "Apply through HC-OJAS. Check the official advertisement for certificates, fee and document-upload instructions. Online application closes 20 January 2027 at 23:59.",
+  "url": "https://hc-ojas.gujarat.gov.in/",
+  "notice": "https://gujarathighcourt.nic.in/hccms/sites/default/files/Recruitment_files/999_999_2026_12_21_145.pdf"
+},
+{
+  "id": "gujarat-highcourt-english-steno-gc-2026",
+  "title": "English Stenographer Grade-II (Group-C) · 99 posts",
+  "org": "High Court of Gujarat",
+  "logo": "HC",
+  "sector": "Government",
+  "cat": "Administration",
+  "dept": "High Court of Gujarat",
+  "city": "Ahmedabad",
+  "state": "Gujarat",
+  "start": "2026-12-28",
+  "date": "2027-01-20",
+  "endTime": "23:59",
+  "pay": "39900–126600",
+  "q": "Graduate",
+  "exp": 0,
+  "elig": "Advertisement RC/1304/2026 (ES2). 99 posts. Graduate from a recognised university; English shorthand speed 100 words per minute; knowledge of computer operation. Age 18–35 as on 20 January 2027, with relaxations specified in the official notice. Pay matrix ₹39,900–₹1,26,600 plus usual allowances. Gujarat-origin restriction applies to reserved-category benefits.",
+  "docs": "Apply through HC-OJAS. Check the official advertisement for certificates, fee and document-upload instructions. Online application closes 20 January 2027 at 23:59.",
+  "url": "https://hc-ojas.gujarat.gov.in/",
+  "notice": "https://gujarathighcourt.nic.in/hccms/sites/default/files/Recruitment_files/999_999_2026_12_21_248.pdf"
+}
 ];
